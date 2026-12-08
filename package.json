@@ -28,6 +28,7 @@
     "lib/index.js",
     "lib/client.js",
     "lib/mcp_adapter.js",
+    "lib/rerank-worker.mjs",
     "bin/restore.js",
     "bin/probe-browser-dep.mjs",
     "bin/probe-verticals.mjs",
